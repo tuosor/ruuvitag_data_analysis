@@ -1,5 +1,5 @@
 # What is this repository about
-RuuviTag can export data in csv format. This small script reads all the files in one pandas dataframe and outputs min and max values for selected columns.
+RuuviTag can export data in csv format. This small script reads all the csv files into one pandas dataframe and outputs min and max values for selected columns.
 
 
 ## First, fire up your cmd.
