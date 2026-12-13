@@ -15,7 +15,7 @@ python -m venv venv
 pip install -r requirements.txt
 ```
 
-## Modify the "data_folder_path" value
+## Modify the "data_folder_path" value in the Python script to where you placed to RuuviTag csv files
 
 ## Run script
 ```
